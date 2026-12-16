@@ -1,4 +1,4 @@
-const API_BASE_URL = "https://your-service-name.onrender.com";
+const API_BASE_URL = "https://smart-study-planner-8n4t.onrender.com";
 
 const form = document.getElementById("planner-form");
 const generateBtn = document.getElementById("generate-btn");
