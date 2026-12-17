@@ -12,3 +12,5 @@ An AI-powered study planner and diagnostic quiz generator built with a FastAPI b
 - **Frontend:** HTML, CSS, JavaScript
 - **Hosting:** Netlify (Frontend), Render (Backend)
 - **CI/CD:** GitHub Actions (`test.yml`)
+
+"Note: The backend is hosted on Render's free tier, so the first request may take ~50–60 seconds to wake up."
